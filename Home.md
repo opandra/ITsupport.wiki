@@ -1,4 +1,4 @@
-# **Welcome to the ITsupport wiki!**
+# **Welcome to the IT support wiki!**
 
 The IT support repository I've curated serves as a comprehensive knowledge hub, drawing from my experience in diverse technological landscapes. Stemming from years of involvement in IT support across multifaceted environments, this repository encapsulates the spectrum of projects I've navigated, intricacies I've encountered, and solutions I've devised.
 

@@ -36,7 +36,7 @@ after restart issue should be fixed.
 
 
 
-# **Audio services stop when connected to a docking station**
+# **Audio services stopping**
 Audio services stop when connecting laptops to a docking station with a Logitech camera plugged into the docking station
 
 

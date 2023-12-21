@@ -1,5 +1,5 @@
 # **No wifi networks appearing**
-**Wifi network drivers are not appearing after I reset a device for a staff member. (this example is for devices running win10+ )**
+**Wifi network drivers are not appearing after I reset a device for a staff member. **
 
 Found the issue was a driver issue, after trying to reinstall windows again I got the same issue. 
 
@@ -31,3 +31,12 @@ after all drivers have been successfully installed restart the computer, you can
 'shutdown -p'
 
 after restart issue should be fixed.
+
+
+
+
+# **Audio services stop when connected to a docking station**
+Audio services stop when connecting laptops to a docking station with a Logitech camera plugged into the docking station
+
+
+

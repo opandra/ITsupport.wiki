@@ -8,9 +8,4 @@ Navigating this repository unveils a trove of documented procedures, insights ga
 
 Through this repository, I aim to offer not just a compendium of fixes but a narrative of growth and adaptability in the dynamic realm of IT support. It's a reflection of the journey through projects, processes, and intricate problem-solving—a testament to the amalgamation of experience and expertise in the realm of technology.
 
-# **test**
-all of the test
-
-
-
 

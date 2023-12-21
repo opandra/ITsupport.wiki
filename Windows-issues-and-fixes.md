@@ -36,8 +36,29 @@ after restart issue should be fixed.
 
 
 
-# **Audio services stopping**
-Audio services stop when connecting laptops to a docking station with a Logitech camera plugged into the docking station
+# **Audio not working with docking station**
+Found that there was an issue when having the Logitech c992 plugged into any docking station will give me an issue with the audio. This issue seems to only affect 
+
+In the Device Manager, the Logitech c992 shows up three times:
+- Audio Input / Output
+- Imaging Devices (the camera)
+- Sound, Video and Game Controller
+If Audio Input/Output and Sound, Video and Game Controller are active, Windows Audio Service is immediately turned off.
+
+The Fix for this is:
+Plugin the webcam into the docking station
+
+Go to device management as administrator and go to 'Sound, video and game controllers'. disable the Logitech webcam, the device ID for the web cam is `USB\VID_046D&PID_085C&REV_0016&MI_02`- make sure that you disable the driver and not uninstall, the reason for this is because the next time the laptop is connected to the device it will reinstall the driver and be enabled.
+
+this can be done in CMD as administrator by typing `pnputil /disable-device /deviceid "USB\VID_046D&PID_085C&REV_0016&MI_02"` this will disable the device.
+
+restart the windows audio services this can be done by going to the services app and scrolling down until you find `Windows audio services` and starting that service if you give it a minute your audio should be back now
+
+Alternatively you can go to cmd as administrator and type `net stop audiosrv` and then `net start audiosrv` to restart the audio services.
+
+I created a script to run this automatically `audioDS.bat` it can be found in the code tab.
+
+Just note this fix will allow you to use the camera only ad a camera, you will not be able to use the microphone or speaker in the camera because in this solution we are disabling it, the issue is a known issue by Logitech and has not been fix as of 22/12/2023.
 
 
 

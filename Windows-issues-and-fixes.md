@@ -20,7 +20,7 @@ type 'exit' -
 this will go back to system32 user so you can install the drivers.
 
 if the driver is encrypted by bitlocker use the command below, the reason I mention this is because at our work we use bitlocker encyption.
-`Manage-dbe -unlock D: -password` -
+`Manage-bde -unlock D: -password` -
 after you type in this command you will be prompted to type in the password, after this the driver will be unlocked and now you can access the dater on the drive.
 
 now that you are able to use the usb use the command below to run the bat file.

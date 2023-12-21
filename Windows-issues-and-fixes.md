@@ -1,4 +1,5 @@
-**# Wifi network drivers are not appearing after I reset a device for a staff member. (this example is for devices running win10+ )**
+# **No wifi networks appearing**
+**Wifi network drivers are not appearing after I reset a device for a staff member. (this example is for devices running win10+ )**
 
 Found the issue was a driver issue, after trying to reinstall windows again I got the same issue. 
 

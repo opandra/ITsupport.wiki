@@ -1,1 +1,0 @@
-Windows, issues and fixes

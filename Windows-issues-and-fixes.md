@@ -48,7 +48,7 @@ If Audio Input/Output and Sound, Video and Game Controller are active, Windows A
 The Fix for this is:
 Plugin the webcam into the docking station
 
-Go to device management as administrator and go to 'Sound, video and game controllers'. disable the Logitech webcam, the device ID for the web cam is `USB\VID_046D&PID_085C&REV_0016&MI_02`- make sure that you disable the driver and not uninstall, the reason for this is because the next time the laptop is connected to the device it will reinstall the driver and be enabled.
+Go to device management as administrator and go to 'Sound, video and game controllers'. disable the Logitech webcam, the device ID for the driver is `USB\VID_046D&PID_085C&REV_0016&MI_02`- make sure that you disable the driver and not uninstall, the reason for this is because the next time the laptop is connected to the device it will reinstall the driver and be enabled.
 
 this can be done in CMD as administrator by typing `pnputil /disable-device /deviceid "USB\VID_046D&PID_085C&REV_0016&MI_02"` this will disable the device.
 

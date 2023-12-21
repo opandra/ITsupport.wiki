@@ -13,23 +13,23 @@ I created a .bat file named 'netdrive.bat' the reason for creating the file was 
 shift+F10 brings up cmd -
 If keyboard isn't working and an external keyboard isn't working you have to plug in the keyboard and hold the power button for 1 second. The screen should turn off to turn it back on spam the space key on the external keyboard.
 
-typing 'diskpart' then 'list volume' -
+typing `diskpart` then list `volume` -
 this will show you all of the different drives that you have in your computer the usb that you have the drivers or .bat file on will be a removable drive
 
 type 'exit' -
 this will go back to system32 user so you can install the drivers.
 
 if the driver is encrypted by bitlocker use the command below, the reason I mention this is because at our work we use bitlocker encyption.
-'Manage-bde -unlock D: -password' -
+`Manage-bde -unlock D: -password` -
 after you type in this command you will be prompted to type in the password, after this the driver will be unlocked and now you can access the dater on the drive.
 
 now that you are able to use the usb use the command below to run the bat file.
-'start D:\scripts\netdrive.bat' - 
+`start D:\scripts\netdrive.bat` - 
 the start command will start the script, alternatively you can run each driver individually with the start command, just locate the driver and run it example is below:
-'start D:\drivers\network\sp142400.exe'
+`start D:\drivers\network\sp142400.exe`
 
 after all drivers have been successfully installed restart the computer, you can use the command below to restart the computer:
-'shutdown -p'
+`shutdown -p`
 
 after restart issue should be fixed.
 

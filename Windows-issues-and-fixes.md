@@ -13,7 +13,7 @@ I created a .bat file named 'netdrive.bat' the reason for creating the file was 
 shift+F10 brings up cmd -
 If keyboard isn't working and an external keyboard isn't working you have to plug in the keyboard and hold the power button for 1 second. The screen should turn off to turn it back on spam the space key on the external keyboard.
 
-typing `diskpart` then list `volume` -
+typing `diskpart` then `list volume` -
 this will show you all of the different drives that you have in your computer the usb that you have the drivers or .bat file on will be a removable drive
 
 type 'exit' -

@@ -16,7 +16,7 @@ If keyboard isn't working and an external keyboard isn't working you have to plu
 typing `diskpart` then `list volume` -
 this will show you all of the different drives that you have in your computer the usb that you have the drivers or .bat file on will be a removable drive
 
-type 'exit' -
+type `exit` -
 this will go back to system32 user so you can install the drivers.
 
 if the driver is encrypted by bitlocker use the command below, the reason I mention this is because at our work we use bitlocker encyption.

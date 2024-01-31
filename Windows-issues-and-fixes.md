@@ -58,7 +58,7 @@ Alternatively you can go to cmd as administrator and type `net stop audiosrv` an
 
 I created a script to run this automatically `audioDS.bat` it can be found in the code tab.
 
-Just note this fix will allow you to use the camera only ad a camera, you will not be able to use the microphone or speaker in the camera because in this solution we are disabling it, the issue is a known issue by Logitech and has not been fix as of 22/12/2023.
+Just note this fix will allow you to use the camera only, you will not be able to use the microphone or speaker in the camera because in this solution we are disabling it, the issue is a known issue by Logitech and has not been fixed.
 
 
 

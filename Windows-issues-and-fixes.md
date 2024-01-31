@@ -37,7 +37,7 @@ after restart issue should be fixed.
 
 
 # **Audio not working with docking station**
-Found that there was an issue when having the Logitech c992 plugged into any docking station will give me an issue with the audio. This issue seems to only affect 
+there is an issue when having the Logitech c992 plugged into any docking station, It will disable the windows audio services. below you will find the fix for this issue
 
 In the Device Manager, the Logitech c992 shows up three times:
 - Audio Input / Output
